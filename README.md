@@ -7,7 +7,7 @@
 
 Native Windows x64 build of [Ghostty](https://ghostty.org) — no WSL2, no emulation, no compatibility layer.
 
-Built on top of [@adilahmeddev's windows-apprt fork](https://github.com/adilahmeddev/ghostty-windows), which is the most complete Windows port in existence (34,337 lines of Windows-specific code).
+Built on top of [@adilahmeddev's windows-apprt fork](https://github.com/adilahmeddev/ghostty-windows), which was the most complete Windows port at the time (34,337 lines of Windows-specific code).
 
 > ## ⚠️ Disclaimer — please read
 >
