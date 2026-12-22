@@ -1,5 +1,5 @@
 # Ghostty Windows — Beta Testing Checklist
-**Tester:** Wylie (Thr45h)
+**Tester:** xThr45hx
 **Binary:** `D:\devbuilds\ghostty-windows\src\zig-out\bin\ghostty.exe`
 **Started:** 2026-03-15
 

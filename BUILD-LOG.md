@@ -1,6 +1,6 @@
 # Ghostty Windows x64 Build Log
 **Started:** 2026-03-14
-**System:** Wylie (Thr45h) — Ryzen 7800X3D / RTX 4060 8GB / 32GB RAM / Windows 11 Pro x64
+**System:** xThr45hx — Ryzen 7800X3D / RTX 4060 8GB / 32GB RAM / Windows 11 Pro x64
 
 ---
 
