@@ -1,5 +1,10 @@
 # Ghostty Windows x64 Native Build
 
+> [!IMPORTANT]
+> **This project is no longer maintained.** For a Ghostty on Windows that gets regular updates, use **[GhostWin](https://github.com/shiweis/ghostwin)**.
+>
+> This was a proof of concept from March 2026: pre-alpha, but working, and as far as I know the first working native Windows build of Ghostty. The code stays up for anyone who wants to learn from it or reuse it.
+
 Native Windows x64 build of [Ghostty](https://ghostty.org) — no WSL2, no emulation, no compatibility layer.
 
 Built on top of [@adilahmeddev's windows-apprt fork](https://github.com/adilahmeddev/ghostty-windows), which is the most complete Windows port in existence (34,337 lines of Windows-specific code).
@@ -10,11 +15,11 @@ Built on top of [@adilahmeddev's windows-apprt fork](https://github.com/adilahme
 >
 > I shared it directly with Ghostty's creator ([@mitchellh](https://github.com/mitchellh)), who appreciated the disclosure. This repo is **not affiliated with or endorsed by** the official Ghostty project.
 >
-> **It may or may not be maintained.** Anyone is free to build from it, fork it, or take whatever pieces are useful. Issues and PRs are welcome, but I can't promise a response time — this is a PoC that happens to work, not a supported product. If you're comfortable with that, enjoy. If not, that's completely fair.
+> **It is not maintained.** Anyone is free to build from it, fork it, or take whatever pieces are useful. This is a PoC that happened to work, not a supported product.
 
 **System:** Ryzen 7800X3D / RTX 4060 8GB / Windows 11 Pro x64
 **Build date:** March 2026
-**Status:** Stable for daily use
+**Status:** Proof of concept, pre-alpha, no longer maintained
 
 ---
 
